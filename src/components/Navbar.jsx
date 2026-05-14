@@ -33,7 +33,7 @@ const Navbar = () => {
           className="text-2xl font-bold font-poppins tracking-tighter"
         >
           <span className="text-white">Gunhal</span>
-          <span className="text-royal">.B</span>
+          <span className="text-royal"> B</span>
         </motion.div>
 
         {/* Desktop Menu */}

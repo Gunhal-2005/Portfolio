@@ -42,7 +42,7 @@ const Hero = () => {
           <motion.div variants={itemVariants} className="flex flex-wrap gap-3">
             {titles.map((title, index) => (
               <span key={index} className="text-xl md:text-2xl text-slate-400 font-light italic">
-                {title} {index < titles.length - 1 && "•"}
+                {title} {index < titles.length - 1 && "|"}
               </span>
             ))}
           </motion.div>
