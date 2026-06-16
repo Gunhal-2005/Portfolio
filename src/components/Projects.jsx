@@ -12,8 +12,8 @@ const Projects = () => {
     <section id="projects" className="section-padding">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold font-poppins mb-4">Featured <span className="text-royal">Projects</span></h2>
-          <div className="w-20 h-1 bg-royal rounded-full mx-auto" />
+          <h2 className="text-4xl font-bold font-poppins mb-4">Featured <span className="text-gold">Projects</span></h2>
+          <div className="w-20 h-1 bg-gradient-to-r from-royal to-gold rounded-full mx-auto" />
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -26,7 +26,7 @@ const Projects = () => {
               transition={{ delay: index * 0.1 }}
               className="group relative"
             >
-              <div className="glass-card h-full flex flex-col overflow-hidden p-0 border-transparent hover:border-royal/30 transition-all duration-500">
+              <div className="glass-card h-full flex flex-col overflow-hidden p-0 border border-white/5 hover:border-gold/30 transition-all duration-500">
                 {/* Project Image Placeholder */}
                 <div className="aspect-video bg-slate-800 relative overflow-hidden group-hover:scale-105 transition-transform duration-700">
                   <div className="absolute inset-0 bg-gradient-to-t from-primary to-transparent opacity-60" />
@@ -52,13 +52,13 @@ const Projects = () => {
                 <div className="p-6 flex flex-col flex-grow">
                   <div className="flex flex-wrap gap-2 mb-4">
                     {project.tech.slice(0, 3).map((t, i) => (
-                      <span key={i} className="text-[10px] font-bold uppercase tracking-widest text-royal bg-royal/10 px-2 py-0.5 rounded border border-royal/20">
+                      <span key={i} className="text-[10px] font-bold uppercase tracking-widest text-gold bg-gold/10 px-2 py-0.5 rounded border border-gold/20">
                         {t}
                       </span>
                     ))}
                     {project.tech.length > 3 && <span className="text-[10px] text-slate-500">+{project.tech.length - 3}</span>}
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-2 group-hover:text-royal transition-colors">{project.title}</h3>
+                  <h3 className="text-xl font-bold text-white mb-2 group-hover:text-gold transition-colors">{project.title}</h3>
                   <p className="text-slate-400 text-sm line-clamp-2 mb-6">
                     {project.description}
                   </p>
@@ -66,7 +66,7 @@ const Projects = () => {
                   <div className="mt-auto flex items-center justify-between">
                     <button 
                       onClick={() => setSelectedProject(project)}
-                      className="text-sm font-semibold text-royal hover:underline underline-offset-4 flex items-center gap-1"
+                      className="text-sm font-semibold text-gold hover:underline underline-offset-4 flex items-center gap-1"
                     >
                       Learn More <Info size={14} />
                     </button>
@@ -101,7 +101,7 @@ const Projects = () => {
               initial={{ opacity: 0, scale: 0.9, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.9, y: 20 }}
-              className="relative glass-card max-w-2xl w-full p-8 overflow-y-auto max-h-[90vh]"
+              className="relative glass-card max-w-2xl w-full p-8 overflow-y-auto max-h-[90vh] border border-gold/30"
             >
               <button 
                 onClick={() => setSelectedProject(null)}
@@ -121,7 +121,7 @@ const Projects = () => {
               <div className="space-y-4">
                 <div className="flex flex-wrap gap-2">
                   {selectedProject.tech.map((t, i) => (
-                    <span key={i} className="text-xs font-bold uppercase tracking-widest text-royal bg-royal/10 px-3 py-1 rounded-full border border-royal/20">
+                    <span key={i} className="text-xs font-bold uppercase tracking-widest text-gold bg-gold/10 px-3 py-1 rounded-full border border-gold/20">
                       {t}
                     </span>
                   ))}

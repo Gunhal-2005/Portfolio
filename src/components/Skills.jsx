@@ -28,7 +28,7 @@ const iconMap = {
 };
 
 const getIcon = (name) => {
-  return iconMap[name] || <FaCode className="text-royal" size={40} />;
+  return iconMap[name] || <FaCode className="text-gold" size={40} />;
 };
 
 const Skills = () => {
@@ -38,8 +38,8 @@ const Skills = () => {
     <section id="skills" className="section-padding">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold font-poppins mb-4">Technical <span className="text-royal">Skills</span></h2>
-          <div className="w-20 h-1 bg-royal rounded-full mx-auto" />
+          <h2 className="text-4xl font-bold font-poppins mb-4">Technical <span className="text-gold">Skills</span></h2>
+          <div className="w-20 h-1 bg-gradient-to-r from-royal to-gold rounded-full mx-auto" />
         </div>
 
         <div className="grid md:grid-cols-2 gap-10">
@@ -50,9 +50,9 @@ const Skills = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: catIndex * 0.1 }}
-              className="glass-card"
+              className="glass-card border border-white/5"
             >
-              <h3 className="text-xl font-bold font-poppins text-white mb-8 border-b border-white/5 pb-2 inline-block">
+              <h3 className="text-xl font-bold font-poppins text-white mb-8 border-b border-gold/20 pb-2 inline-block">
                 {category.category}
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">

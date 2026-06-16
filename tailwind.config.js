@@ -7,15 +7,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#0A192F",
-        secondary: "#112240",
-        accent: "#64FFDA",
-        royal: "#4169E1",
-        navy: {
-          light: "#112240",
-          DEFAULT: "#0A192F",
-          dark: "#020C1B",
-        },
+        primary: "#030712", // Obsidian Black/Navy
+        secondary: "#0B1528", // Deep Royal Navy Card
+        accent: "#D4AF37", // Gold Accent
+        royal: "#4169E1", // Royal Blue
+        gold: "#D4AF37", // Gold Color
       },
       fontFamily: {
         inter: ["Inter", "sans-serif"],

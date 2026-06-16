@@ -20,9 +20,9 @@ const About = () => {
             className="md:w-1/2 space-y-6"
           >
             <h2 className="text-4xl font-bold font-poppins">
-              About <span className="text-royal">Me</span>
+              About <span className="text-gold">Me</span>
             </h2>
-            <div className="w-20 h-1 bg-royal rounded-full" />
+            <div className="w-20 h-1 bg-gradient-to-r from-royal to-gold rounded-full" />
             <p className="text-lg text-slate-400 leading-relaxed">
               {text}
             </p>
@@ -32,10 +32,10 @@ const About = () => {
                 return (
                   <motion.div 
                     key={index}
-                    whileHover={{ scale: 1.05 }}
-                    className="p-4 glass-card flex items-start gap-3"
+                    whileHover={{ scale: 1.03, y: -2 }}
+                    className="p-4 glass-card flex items-start gap-3 border border-white/5 hover:border-gold/30"
                   >
-                    <Icon className="text-royal shrink-0" size={20} />
+                    <Icon className="text-gold shrink-0" size={20} />
                     <span className="text-sm font-medium text-slate-300">{highlight}</span>
                   </motion.div>
                 );
@@ -50,10 +50,10 @@ const About = () => {
             className="md:w-1/2"
           >
             <div className="relative group">
-              <div className="absolute -inset-1 bg-gradient-to-r from-royal to-cyan-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
-              <div className="relative glass-card aspect-video flex items-center justify-center overflow-hidden">
+              <div className="absolute -inset-1 bg-gradient-to-r from-royal to-gold rounded-2xl blur opacity-20 group-hover:opacity-45 transition duration-1000 group-hover:duration-200"></div>
+              <div className="relative glass-card aspect-video flex items-center justify-center overflow-hidden border border-white/5 group-hover:border-gold/20">
                 <div className="text-center p-8">
-                  <h3 className="text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-royal to-cyan-400 mb-4 font-poppins tracking-tight drop-shadow-lg">MERN</h3>
+                  <h3 className="text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-royal via-indigo-400 to-gold mb-4 font-poppins tracking-tight drop-shadow-lg">MERN</h3>
                   <p className="text-slate-300 max-w-sm mx-auto font-medium">
                     Transforming ideas into robust full-stack applications with modern architecture and seamless performance.
                   </p>

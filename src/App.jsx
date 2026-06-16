@@ -10,6 +10,7 @@ import Education from './components/Education';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import WhatsAppFloat from './components/WhatsAppFloat';
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
 
       <Footer />
       <ScrollToTop />
+      <WhatsAppFloat />
     </div>
   );
 }

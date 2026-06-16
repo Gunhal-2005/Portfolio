@@ -10,8 +10,8 @@ const Education = () => {
     <section id="education" className="section-padding relative overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold font-poppins mb-4">Academic <span className="text-royal">Journey</span></h2>
-          <div className="w-20 h-1 bg-royal rounded-full mx-auto" />
+          <h2 className="text-4xl font-bold font-poppins mb-4">Academic <span className="text-gold">Journey</span></h2>
+          <div className="w-20 h-1 bg-gradient-to-r from-royal to-gold rounded-full mx-auto" />
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
@@ -23,17 +23,17 @@ const Education = () => {
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
               whileHover={{ y: -10 }}
-              className="glass-card flex flex-col items-center text-center group"
+              className="glass-card flex flex-col items-center text-center group border border-white/5 hover:border-gold/30"
             >
-              <div className="w-16 h-16 rounded-2xl bg-royal/10 border border-royal/20 flex items-center justify-center mb-6 group-hover:bg-royal/20 transition-colors">
-                <GraduationCap className="text-royal" size={32} />
+              <div className="w-16 h-16 rounded-2xl bg-gold/10 border border-gold/20 flex items-center justify-center mb-6 group-hover:bg-gold/20 transition-colors">
+                <GraduationCap className="text-gold" size={32} />
               </div>
               <h3 className="text-xl font-bold text-white mb-2">{edu.degree}</h3>
-              <p className="text-royal text-sm font-medium mb-4">{edu.institution}</p>
+              <p className="text-gold text-sm font-medium mb-4">{edu.institution}</p>
               
               <div className="w-full space-y-4 mt-auto border-t border-white/5 pt-6">
                 <div className="flex items-center justify-center gap-2 text-slate-400 text-sm">
-                  <Calendar size={14} className="text-royal" />
+                  <Calendar size={14} className="text-gold" />
                   <span>{edu.year}</span>
                 </div>
                 <div className="flex items-center justify-center gap-2">

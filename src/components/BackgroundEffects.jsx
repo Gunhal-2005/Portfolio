@@ -30,10 +30,10 @@ const BackgroundEffects = () => {
       
       {/* Particles (Simple implementation) */}
       <div className="absolute inset-0 pointer-events-none">
-        {[...Array(20)].map((_, i) => (
+        {[...Array(25)].map((_, i) => (
           <motion.div
             key={i}
-            className="absolute w-1 h-1 bg-royal/20 rounded-full"
+            className={`absolute w-1 h-1 rounded-full ${i % 2 === 0 ? 'bg-royal/20' : 'bg-gold/20'}`}
             initial={{ 
               x: Math.random() * 100 + "%", 
               y: Math.random() * 100 + "%",
